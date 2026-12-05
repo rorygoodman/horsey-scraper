@@ -1,0 +1,358 @@
+{
+  "computedAt": "2026-12-05T20:18:22.588090Z",
+  "betfairScrapedAt": "2026-12-05T20:18:03.136454Z",
+  "williamhillScrapedAt": "2026-12-05T20:18:14.820066Z",
+  "horseCount": 14,
+  "horses": [
+    {
+      "venue": "Gulfstream Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:20:00Z",
+      "marketName": "20:20 Gulfstream Park - R7 1m1f Claim",
+      "betfairWinMarketId": "1.266473521",
+      "runner": {
+        "name": "Calling The Shots",
+        "selectionId": 5169
+      },
+      "williamhill": {
+        "winPrice": 2.2,
+        "winPriceRaw": "6/5",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 2.32,
+        "placeLay": 1.79,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.1627335773454055
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-05T20:35:00Z",
+      "marketName": "20:35 Tampa Bay Downs - R7 1m Mdn",
+      "betfairWinMarketId": "1.266473497",
+      "runner": {
+        "name": "Minority Interest",
+        "selectionId": 6397088
+      },
+      "williamhill": {
+        "winPrice": 2.625,
+        "winPriceRaw": "13/8",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.35,
+        "placeLay": 1.76,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.23178850067842616
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-05T20:35:00Z",
+      "marketName": "20:35 Tampa Bay Downs - R7 1m Mdn",
+      "betfairWinMarketId": "1.266473497",
+      "runner": {
+        "name": "Mahogany Dream",
+        "selectionId": 100520556
+      },
+      "williamhill": {
+        "winPrice": 2.2,
+        "winPriceRaw": "6/5",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.0,
+        "placeLay": 1.71,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.27076023391812865
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-05T20:35:00Z",
+      "marketName": "20:35 Tampa Bay Downs - R7 1m Mdn",
+      "betfairWinMarketId": "1.266473497",
+      "runner": {
+        "name": "Indigo Mo",
+        "selectionId": 99848208
+      },
+      "williamhill": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.6,
+        "placeLay": 2.64,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2803030303030303
+    },
+    {
+      "venue": "Gulfstream Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:20:00Z",
+      "marketName": "20:20 Gulfstream Park - R7 1m1f Claim",
+      "betfairWinMarketId": "1.266473521",
+      "runner": {
+        "name": "Boombox Betty",
+        "selectionId": 74900056
+      },
+      "williamhill": {
+        "winPrice": 5.5,
+        "winPriceRaw": "9/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 6.2,
+        "placeLay": 4.1,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.2973052714398112
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:28:00Z",
+      "marketName": "20:28 Oaklawn Park - R5 6f Claim",
+      "betfairWinMarketId": "1.266473569",
+      "runner": {
+        "name": "Check's On The Way",
+        "selectionId": 75444498
+      },
+      "williamhill": {
+        "winPrice": 2.875,
+        "winPriceRaw": "15/8",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.85,
+        "placeLay": 2.26,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.3224198368003678
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:28:00Z",
+      "marketName": "20:28 Oaklawn Park - R5 6f Claim",
+      "betfairWinMarketId": "1.266473569",
+      "runner": {
+        "name": "Martini Blu",
+        "selectionId": 7051565
+      },
+      "williamhill": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.2,
+        "placeLay": 3.55,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.3278710725893824
+    },
+    {
+      "venue": "Gulfstream Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:20:00Z",
+      "marketName": "20:20 Gulfstream Park - R7 1m1f Claim",
+      "betfairWinMarketId": "1.266473521",
+      "runner": {
+        "name": "Spirit Of Jamaica",
+        "selectionId": 81191754
+      },
+      "williamhill": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 9.0,
+        "placeLay": 6.8,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.39031862745098034
+    },
+    {
+      "venue": "Gulfstream Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:20:00Z",
+      "marketName": "20:20 Gulfstream Park - R7 1m1f Claim",
+      "betfairWinMarketId": "1.266473521",
+      "runner": {
+        "name": "Loping Along",
+        "selectionId": 93971373
+      },
+      "williamhill": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 6.2,
+        "placeLay": 3.9,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.39671215880893296
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-05T20:34:00Z",
+      "marketName": "20:34 Woodbine - R6 7f Mdn",
+      "betfairWinMarketId": "1.266473149",
+      "runner": {
+        "name": "D'Oro's Romance",
+        "selectionId": 103380365
+      },
+      "williamhill": {
+        "winPrice": 2.625,
+        "winPriceRaw": "13/8",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.7,
+        "placeLay": 2.98,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.49842924460945315
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:28:00Z",
+      "marketName": "20:28 Oaklawn Park - R5 6f Claim",
+      "betfairWinMarketId": "1.266473569",
+      "runner": {
+        "name": "Ismybusiness",
+        "selectionId": 71090960
+      },
+      "williamhill": {
+        "winPrice": 6.0,
+        "winPriceRaw": "5/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 9.6,
+        "placeLay": 5.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5089285714285714
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-05T20:34:00Z",
+      "marketName": "20:34 Woodbine - R6 7f Mdn",
+      "betfairWinMarketId": "1.266473149",
+      "runner": {
+        "name": "La Diva",
+        "selectionId": 13545270
+      },
+      "williamhill": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.5,
+        "placeLay": 8.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5121753246753247
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-05T20:28:00Z",
+      "marketName": "20:28 Oaklawn Park - R5 6f Claim",
+      "betfairWinMarketId": "1.266473569",
+      "runner": {
+        "name": "Midnight Majesty",
+        "selectionId": 42026864
+      },
+      "williamhill": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.8,
+        "placeLay": 4.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5267558528428093
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-05T20:34:00Z",
+      "marketName": "20:34 Woodbine - R6 7f Mdn",
+      "betfairWinMarketId": "1.266473149",
+      "runner": {
+        "name": "Arrabbiata",
+        "selectionId": 38418107
+      },
+      "williamhill": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.2,
+        "placeLay": 5.2,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.6022514071294559
+    }
+  ]
+}
