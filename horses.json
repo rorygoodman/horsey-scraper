@@ -1,0 +1,1208 @@
+{
+  "computedAt": "2026-12-12T18:24:17.057717Z",
+  "betfairScrapedAt": "2026-12-12T18:24:03.562929Z",
+  "paddypowerScrapedAt": "2026-12-12T18:24:05.248362Z",
+  "horseCount": 48,
+  "horses": [
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Diligent Resdev",
+        "selectionId": 61975137
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.6,
+        "placeLay": 2.04,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.11239495798319332
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Credit Forgedd It",
+        "selectionId": 83060709
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.0,
+        "placeLay": 2.02,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.13778877887788776
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Be Frank",
+        "selectionId": 1464385
+      },
+      "paddypower": {
+        "winPrice": 7.0,
+        "winPriceRaw": "6/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.0,
+        "placeLay": 2.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.13942307692307687
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Palliser",
+        "selectionId": 101789453
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.0,
+        "placeLay": 1.79,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.15307262569832392
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Yes Im Mali",
+        "selectionId": 70296603
+      },
+      "paddypower": {
+        "winPrice": 8.5,
+        "winPriceRaw": "15/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.0,
+        "placeLay": 2.98,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.1555369127516779
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Ubetterseethis",
+        "selectionId": 82473632
+      },
+      "paddypower": {
+        "winPrice": 4.333333333333333,
+        "winPriceRaw": "10/3",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.2,
+        "placeLay": 1.99,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.16457286432160811
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Asian Journey",
+        "selectionId": 85725311
+      },
+      "paddypower": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.4,
+        "placeLay": 2.04,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.16666666666666674
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Signcastle City",
+        "selectionId": 46145341
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.8,
+        "placeLay": 1.95,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.17307692307692302
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Zipwire",
+        "selectionId": 85994541
+      },
+      "paddypower": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 19.0,
+        "placeLay": 4.4,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.17344497607655507
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Amber Hamur",
+        "selectionId": 89943967
+      },
+      "paddypower": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 27.0,
+        "placeLay": 5.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.1800766283524904
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Anton Mauve",
+        "selectionId": 97460209
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 13.5,
+        "placeLay": 3.65,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.18163368848300354
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Akrivos",
+        "selectionId": 85907640
+      },
+      "paddypower": {
+        "winPrice": 29.0,
+        "winPriceRaw": "28/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 38.0,
+        "placeLay": 7.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.18421052631578938
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Supreme Dancer",
+        "selectionId": 82473629
+      },
+      "paddypower": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 15.5,
+        "placeLay": 4.3,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.18529632408102015
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Juan Les Pins",
+        "selectionId": 216060
+      },
+      "paddypower": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.6,
+        "placeLay": 2.74,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.18915674222051482
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-12T18:33:00Z",
+      "marketName": "18:33 Woodbine - R2 7f Claim",
+      "betfairWinMarketId": "1.266737544",
+      "runner": {
+        "name": "Misty Eyed",
+        "selectionId": 592
+      },
+      "paddypower": {
+        "winPrice": 2.2,
+        "winPriceRaw": "6/5",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 2.46,
+        "placeLay": 1.72,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.1923804121762147
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Wicket Keeper",
+        "selectionId": 74010996
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.6,
+        "placeLay": 3.1,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.19298574643660915
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Aerial Silk",
+        "selectionId": 88043574
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.6,
+        "placeLay": 2.16,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.19484702093397743
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Ardaddy",
+        "selectionId": 78060256
+      },
+      "paddypower": {
+        "winPrice": 23.0,
+        "winPriceRaw": "22/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 28.0,
+        "placeLay": 7.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.20357142857142851
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Beale Street",
+        "selectionId": 13182452
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.4,
+        "placeLay": 2.24,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2075892857142858
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Tasever",
+        "selectionId": 49101029
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 9.6,
+        "placeLay": 2.88,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.21006944444444442
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Hunky Dory",
+        "selectionId": 13095708
+      },
+      "paddypower": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 17.0,
+        "placeLay": 4.3,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.22229822161422708
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Sanafi Zabeel",
+        "selectionId": 83094910
+      },
+      "paddypower": {
+        "winPrice": 10.0,
+        "winPriceRaw": "9/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 12.0,
+        "placeLay": 3.95,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.22890295358649793
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Zain Primus",
+        "selectionId": 86991842
+      },
+      "paddypower": {
+        "winPrice": 6.0,
+        "winPriceRaw": "5/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.8,
+        "placeLay": 2.62,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.23370522607163835
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Grand Traverse",
+        "selectionId": 53721193
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.0,
+        "placeLay": 2.96,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2364864864864865
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Enola Grey",
+        "selectionId": 18371356
+      },
+      "paddypower": {
+        "winPrice": 6.0,
+        "winPriceRaw": "5/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.6,
+        "placeLay": 2.76,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.24294431731502664
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-12T18:33:00Z",
+      "marketName": "18:33 Tampa Bay Downs - R3 1m1f Allw Claim",
+      "betfairWinMarketId": "1.266737631",
+      "runner": {
+        "name": "Adios Cole",
+        "selectionId": 67909153
+      },
+      "paddypower": {
+        "winPrice": 2.375,
+        "winPriceRaw": "11/8",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 2.72,
+        "placeLay": 2.3,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.2712995524296675
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T19:15:00Z",
+      "marketName": "19:15 Newcastle - 1m Hcap",
+      "betfairWinMarketId": "1.266717204",
+      "runner": {
+        "name": "Archangel Josepi",
+        "selectionId": 88209711
+      },
+      "paddypower": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 20.0,
+        "placeLay": 5.4,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.27314814814814814
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Buckeye Favorite",
+        "selectionId": 86714087
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.4,
+        "placeLay": 3.45,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.27616747181964585
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-12T18:33:00Z",
+      "marketName": "18:33 Woodbine - R2 7f Claim",
+      "betfairWinMarketId": "1.266737544",
+      "runner": {
+        "name": "More Money Hunny",
+        "selectionId": 58717974
+      },
+      "paddypower": {
+        "winPrice": 3.5,
+        "winPriceRaw": "5/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.6,
+        "placeLay": 2.2,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2786561264822134
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Mancuso",
+        "selectionId": 5509574
+      },
+      "paddypower": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.6,
+        "placeLay": 3.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2807017543859649
+    },
+    {
+      "venue": "Wolverhampton",
+      "country": "GB",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Wolverhampton - 1m1f Hcap",
+      "betfairWinMarketId": "1.266717260",
+      "runner": {
+        "name": "Q T Pie",
+        "selectionId": 85756266
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 40.0,
+        "placeLay": 7.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.29038461538461535
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-12T18:33:00Z",
+      "marketName": "18:33 Tampa Bay Downs - R3 1m1f Allw Claim",
+      "betfairWinMarketId": "1.266737631",
+      "runner": {
+        "name": "Eyes On the King",
+        "selectionId": 47922609
+      },
+      "paddypower": {
+        "winPrice": 2.375,
+        "winPriceRaw": "11/8",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 3.05,
+        "placeLay": 2.4,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.33070782103825125
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:38:00Z",
+      "marketName": "18:38 Belmont Park - R5 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737475",
+      "runner": {
+        "name": "Hyperborean Spirit",
+        "selectionId": 102367382
+      },
+      "paddypower": {
+        "winPrice": 3.75,
+        "winPriceRaw": "11/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.9,
+        "placeLay": 3.2,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.37515943877551017
+    },
+    {
+      "venue": "Newcastle",
+      "country": "GB",
+      "offTime": "2026-12-12T18:45:00Z",
+      "marketName": "18:45 Newcastle - 6f Hcap",
+      "betfairWinMarketId": "1.266717197",
+      "runner": {
+        "name": "Saffron Dandy",
+        "selectionId": 83242526
+      },
+      "paddypower": {
+        "winPrice": 51.0,
+        "winPriceRaw": "50/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 90.0,
+        "placeLay": 18.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.4111111111111111
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:38:00Z",
+      "marketName": "18:38 Belmont Park - R5 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737475",
+      "runner": {
+        "name": "Graffiti",
+        "selectionId": 12494905
+      },
+      "paddypower": {
+        "winPrice": 8.0,
+        "winPriceRaw": "7/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.6,
+        "placeLay": 11.5,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.43053589484327603
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:38:00Z",
+      "marketName": "18:38 Belmont Park - R5 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737475",
+      "runner": {
+        "name": "Keep Mikey in Mind",
+        "selectionId": 106070037
+      },
+      "paddypower": {
+        "winPrice": 8.0,
+        "winPriceRaw": "7/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 11.5,
+        "placeLay": 10.5,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.537888198757764
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:38:00Z",
+      "marketName": "18:38 Belmont Park - R5 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737475",
+      "runner": {
+        "name": "Ultra Kaz",
+        "selectionId": 106070036
+      },
+      "paddypower": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.2,
+        "placeLay": 6.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5968218773096822
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Loves to Fish",
+        "selectionId": 101554039
+      },
+      "paddypower": {
+        "winPrice": 3.25,
+        "winPriceRaw": "9/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.8,
+        "placeLay": 4.5,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5999183006535947
+    },
+    {
+      "venue": "Woodbine",
+      "country": "US",
+      "offTime": "2026-12-12T18:33:00Z",
+      "marketName": "18:33 Woodbine - R2 7f Claim",
+      "betfairWinMarketId": "1.266737544",
+      "runner": {
+        "name": "Kavala",
+        "selectionId": 50612850
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 14.0,
+        "placeLay": 9.2,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7236024844720497
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Fujita",
+        "selectionId": 106070066
+      },
+      "paddypower": {
+        "winPrice": 3.75,
+        "winPriceRaw": "11/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 12.5,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8370833333333334
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Helenes Power",
+        "selectionId": 83755009
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 42.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.844047619047619
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Wanna Rock",
+        "selectionId": 42476699
+      },
+      "paddypower": {
+        "winPrice": 17.0,
+        "winPriceRaw": "16/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 75.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8516666666666667
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Whispering Charm",
+        "selectionId": 10119891
+      },
+      "paddypower": {
+        "winPrice": 10.0,
+        "winPriceRaw": "9/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 60.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8933333333333333
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Couru",
+        "selectionId": 22117811
+      },
+      "paddypower": {
+        "winPrice": 41.0,
+        "winPriceRaw": "40/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 1000.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9045
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Dreaming of June",
+        "selectionId": 89120865
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 590.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9279661016949152
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Hotchkiss",
+        "selectionId": 81555677
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 950.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9363157894736842
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Saint Laurent",
+        "selectionId": 29460
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 1000.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.937
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-12T18:30:00Z",
+      "marketName": "18:30 Oaklawn Park - R1 6f Mdn Claim",
+      "betfairWinMarketId": "1.266737686",
+      "runner": {
+        "name": "Yokai",
+        "selectionId": 22471226
+      },
+      "paddypower": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 940.0,
+        "placeLay": 60.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9471631205673758
+    }
+  ]
+}
