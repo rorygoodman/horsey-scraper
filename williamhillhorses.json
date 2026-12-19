@@ -1,0 +1,1083 @@
+{
+  "computedAt": "2026-12-19T20:56:21.746187Z",
+  "betfairScrapedAt": "2026-12-19T20:56:03.588938Z",
+  "williamhillScrapedAt": "2026-12-19T20:56:15.775291Z",
+  "horseCount": 43,
+  "horses": [
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Yes I Will",
+        "selectionId": 7041275
+      },
+      "williamhill": {
+        "winPrice": 1.8,
+        "winPriceRaw": "4/5",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 2.0,
+        "placeLay": 1.34,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.11716417910447752
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-19T21:15:00Z",
+      "marketName": "21:15 Fair Grounds - R6 1m1f Stks",
+      "betfairWinMarketId": "1.267062577",
+      "runner": {
+        "name": "So Sandy",
+        "selectionId": 72552510
+      },
+      "williamhill": {
+        "winPrice": 1.6666666666666665,
+        "winPriceRaw": "4/6",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 1.97,
+        "placeLay": 1.31,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.13169553480321894
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Sangarette",
+        "selectionId": 92506469
+      },
+      "williamhill": {
+        "winPrice": 7.0,
+        "winPriceRaw": "6/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.6,
+        "placeLay": 2.98,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.17034616743200282
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Shot At Perfection",
+        "selectionId": 86992776
+      },
+      "williamhill": {
+        "winPrice": 6.0,
+        "winPriceRaw": "5/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.6,
+        "placeLay": 2.78,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2455509276789094
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Battalion Leader",
+        "selectionId": 83954527
+      },
+      "williamhill": {
+        "winPrice": 8.0,
+        "winPriceRaw": "7/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 12.0,
+        "placeLay": 2.92,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2557077625570776
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Boujee Beach",
+        "selectionId": 73271339
+      },
+      "williamhill": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.1,
+        "placeLay": 2.3,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.26001705029838007
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Heavenly Mary",
+        "selectionId": 99171770
+      },
+      "williamhill": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 15.0,
+        "placeLay": 4.7,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.31418439716312063
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Caves",
+        "selectionId": 6567458
+      },
+      "williamhill": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.7,
+        "placeLay": 2.44,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.32125395455852745
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "I'm Due",
+        "selectionId": 73231759
+      },
+      "williamhill": {
+        "winPrice": 4.333333333333334,
+        "winPriceRaw": "10/3",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 23.0,
+        "placeLay": 1.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.44283413848631237
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Start Her Up",
+        "selectionId": 96020772
+      },
+      "williamhill": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 24.0,
+        "placeLay": 9.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.47638888888888886
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-19T21:15:00Z",
+      "marketName": "21:15 Fair Grounds - R6 1m1f Stks",
+      "betfairWinMarketId": "1.267062577",
+      "runner": {
+        "name": "Surface To Air",
+        "selectionId": 829003
+      },
+      "williamhill": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 18.5,
+        "placeLay": 3.95,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.5236914129319192
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-19T21:15:00Z",
+      "marketName": "21:15 Fair Grounds - R6 1m1f Stks",
+      "betfairWinMarketId": "1.267062577",
+      "runner": {
+        "name": "Malarchuk",
+        "selectionId": 61076444
+      },
+      "williamhill": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 19.0,
+        "placeLay": 3.95,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.5283144570286475
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Racerx",
+        "selectionId": 84410028
+      },
+      "williamhill": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 48.0,
+        "placeLay": 5.3,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5438286163522013
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-19T21:15:00Z",
+      "marketName": "21:15 Fair Grounds - R6 1m1f Stks",
+      "betfairWinMarketId": "1.267062577",
+      "runner": {
+        "name": "Gigante",
+        "selectionId": 14725284
+      },
+      "williamhill": {
+        "winPrice": 4.333333333333334,
+        "winPriceRaw": "10/3",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 14.5,
+        "placeLay": 3.4,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.5809668695064232
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "American Tact",
+        "selectionId": 95841490
+      },
+      "williamhill": {
+        "winPrice": 10.0,
+        "winPriceRaw": "9/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 65.0,
+        "placeLay": 4.4,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.604895104895105
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Zaino",
+        "selectionId": 54707287
+      },
+      "williamhill": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 90.0,
+        "placeLay": 5.1,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.6447712418300653
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Highlight Show",
+        "selectionId": 11925621
+      },
+      "williamhill": {
+        "winPrice": 19.0,
+        "winPriceRaw": "18/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 32.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7007291666666666
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Nyad",
+        "selectionId": 91207105
+      },
+      "williamhill": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 22.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7256400742115028
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Balloteer",
+        "selectionId": 99493521
+      },
+      "williamhill": {
+        "winPrice": 2.625,
+        "winPriceRaw": "13/8",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.4,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7942526830808081
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Sissy Sox",
+        "selectionId": 85224923
+      },
+      "williamhill": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 32.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8108673469387755
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Yacht Master",
+        "selectionId": 83605099
+      },
+      "williamhill": {
+        "winPrice": 3.0,
+        "winPriceRaw": "2/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.8,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8288383838383838
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Time To Fly",
+        "selectionId": 12467
+      },
+      "williamhill": {
+        "winPrice": 6.0,
+        "winPriceRaw": "5/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 22.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.8624765698219307
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Supersonic Blue",
+        "selectionId": 76499092
+      },
+      "williamhill": {
+        "winPrice": 5.5,
+        "winPriceRaw": "9/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 23.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.8793280117753624
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Pulling Threads",
+        "selectionId": 93031000
+      },
+      "williamhill": {
+        "winPrice": 19.0,
+        "winPriceRaw": "18/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 85.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8858394607843137
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "San Antonio Sara",
+        "selectionId": 85871767
+      },
+      "williamhill": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 95.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8868963646228974
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Decimation",
+        "selectionId": 24003001
+      },
+      "williamhill": {
+        "winPrice": 4.333333333333334,
+        "winPriceRaw": "10/3",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 19.5,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8880385487528344
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Distant Fleet",
+        "selectionId": 80175155
+      },
+      "williamhill": {
+        "winPrice": 3.75,
+        "winPriceRaw": "11/4",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 18.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.8949634879725086
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Sargent Bilko",
+        "selectionId": 97764400
+      },
+      "williamhill": {
+        "winPrice": 7.0,
+        "winPriceRaw": "6/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 34.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8959363745498199
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Candy Bar",
+        "selectionId": 24630163
+      },
+      "williamhill": {
+        "winPrice": 3.25,
+        "winPriceRaw": "9/4",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 16.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.8976236979166666
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T20:58:00Z",
+      "marketName": "20:58 Oaklawn Park - R6 6f Mdn Claim",
+      "betfairWinMarketId": "1.267062547",
+      "runner": {
+        "name": "Sister Wife",
+        "selectionId": 27550490
+      },
+      "williamhill": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 80.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9042708333333334
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Brick City",
+        "selectionId": 94697819
+      },
+      "williamhill": {
+        "winPrice": 17.0,
+        "winPriceRaw": "16/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 140.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9370982142857143
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Eye On Ry",
+        "selectionId": 58717881
+      },
+      "williamhill": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 65.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.9488005050505051
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "All The Luck",
+        "selectionId": 71661933
+      },
+      "williamhill": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 220.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9496685606060606
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Schwarz",
+        "selectionId": 61103835
+      },
+      "williamhill": {
+        "winPrice": 67.0,
+        "winPriceRaw": "66/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9541746652446972
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "You And R Us",
+        "selectionId": 100920940
+      },
+      "williamhill": {
+        "winPrice": 51.0,
+        "winPriceRaw": "50/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9651340996168583
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Nathaniel's Hope",
+        "selectionId": 41236807
+      },
+      "williamhill": {
+        "winPrice": 51.0,
+        "winPriceRaw": "50/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 970.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9680412371134021
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "By My Boss",
+        "selectionId": 102901629
+      },
+      "williamhill": {
+        "winPrice": 8.5,
+        "winPriceRaw": "15/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 170.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9737373737373738
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-19T21:15:00Z",
+      "marketName": "21:15 Fair Grounds - R6 1m1f Stks",
+      "betfairWinMarketId": "1.267062577",
+      "runner": {
+        "name": "Perry County",
+        "selectionId": 72520228
+      },
+      "williamhill": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 330.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.9749289772727273
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "Go Go Sadie",
+        "selectionId": 39334113
+      },
+      "williamhill": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 330.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.9798650568181818
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "Lindenborg",
+        "selectionId": 100994006
+      },
+      "williamhill": {
+        "winPrice": 29.0,
+        "winPriceRaw": "28/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9799312714776632
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2026-12-19T21:05:00Z",
+      "marketName": "21:05 Tampa Bay Downs - R8 7f Claim",
+      "betfairWinMarketId": "1.267080560",
+      "runner": {
+        "name": "Wise Words",
+        "selectionId": 50513
+      },
+      "williamhill": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 950.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9832545649838883
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-19T21:23:00Z",
+      "marketName": "21:23 Turf Paradise - R4 5f Allw Claim",
+      "betfairWinMarketId": "1.267062607",
+      "runner": {
+        "name": "First Call",
+        "selectionId": 13433594
+      },
+      "williamhill": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 450.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.9835353535353535
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2026-12-19T21:28:00Z",
+      "marketName": "21:28 Oaklawn Park - R7 6f Stks",
+      "betfairWinMarketId": "1.267062550",
+      "runner": {
+        "name": "John Elneigh",
+        "selectionId": 101673281
+      },
+      "williamhill": {
+        "winPrice": 23.0,
+        "winPriceRaw": "22/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9840543364681296
+    }
+  ]
+}
