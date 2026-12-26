@@ -1,0 +1,1033 @@
+{
+  "computedAt": "2026-12-26T23:00:13.016113Z",
+  "betfairScrapedAt": "2026-12-26T23:00:03.317193Z",
+  "paddypowerScrapedAt": "2026-12-26T23:00:04.529511Z",
+  "horseCount": 41,
+  "horses": [
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Bravaro",
+        "selectionId": 77081702
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 11.5,
+        "placeLay": 2.66,
+        "placeMarket": "TOP_3"
+      },
+      "edge": 0.042170644001307656
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Ships Inn",
+        "selectionId": 91758164
+      },
+      "paddypower": {
+        "winPrice": 5.5,
+        "winPriceRaw": "9/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.4,
+        "placeLay": 2.94,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.16761148904006062
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Proletariat",
+        "selectionId": 162911
+      },
+      "paddypower": {
+        "winPrice": 1.666666666666667,
+        "winPriceRaw": "4/6",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 2.06,
+        "placeLay": 1.41,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.19357800270834757
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Shut Up Michael",
+        "selectionId": 40626697
+      },
+      "paddypower": {
+        "winPrice": 8.0,
+        "winPriceRaw": "7/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.0,
+        "placeLay": 4.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.19999999999999996
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Glory Me",
+        "selectionId": 85953808
+      },
+      "paddypower": {
+        "winPrice": 3.5,
+        "winPriceRaw": "5/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.8,
+        "placeLay": 2.24,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.20465225563909772
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Bro Bro",
+        "selectionId": 71953510
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.8,
+        "placeLay": 2.52,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2658730158730158
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Path To Power",
+        "selectionId": 11628887
+      },
+      "paddypower": {
+        "winPrice": 9.0,
+        "winPriceRaw": "8/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.5,
+        "placeLay": 5.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.3114285714285714
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Wrong Shoes",
+        "selectionId": 88252955
+      },
+      "paddypower": {
+        "winPrice": 3.0,
+        "winPriceRaw": "2/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.4,
+        "placeLay": 2.36,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.36248073959938365
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Deucari",
+        "selectionId": 103159632
+      },
+      "paddypower": {
+        "winPrice": 10.0,
+        "winPriceRaw": "9/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 12.0,
+        "placeLay": 7.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.3833333333333333
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Tribalism",
+        "selectionId": 12052656
+      },
+      "paddypower": {
+        "winPrice": 5.0,
+        "winPriceRaw": "4/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.0,
+        "placeLay": 3.65,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.4409246575342466
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Old Flag",
+        "selectionId": 63131954
+      },
+      "paddypower": {
+        "winPrice": 3.25,
+        "winPriceRaw": "9/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 4.8,
+        "placeLay": 3.35,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.4450404228855721
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Powered by Family",
+        "selectionId": 90214887
+      },
+      "paddypower": {
+        "winPrice": 4.5,
+        "winPriceRaw": "7/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 7.4,
+        "placeLay": 3.4,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.44594594594594583
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Plutarch",
+        "selectionId": 87559724
+      },
+      "paddypower": {
+        "winPrice": 2.2,
+        "winPriceRaw": "6/5",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 2.4,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5410340136054421
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Berts Prospect",
+        "selectionId": 62486167
+      },
+      "paddypower": {
+        "winPrice": 3.25,
+        "winPriceRaw": "9/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 6.6,
+        "placeLay": 3.55,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5495625266752027
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Mo Town Renee",
+        "selectionId": 90101830
+      },
+      "paddypower": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 17.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5568443627450981
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Roscoes Brother",
+        "selectionId": 100049180
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 15.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.6318027210884354
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Captivator",
+        "selectionId": 4752576
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7491666666666666
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Unrivaled Time",
+        "selectionId": 87821698
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 24.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.7693027210884353
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Cliff Diver",
+        "selectionId": 43702253
+      },
+      "paddypower": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 36.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8317006802721089
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Jordi Bear",
+        "selectionId": 84790390
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 34.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.836704681872749
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Ready Comete",
+        "selectionId": 100020063
+      },
+      "paddypower": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 44.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8505201499531396
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Shotgun Runner",
+        "selectionId": 60461288
+      },
+      "paddypower": {
+        "winPrice": 13.0,
+        "winPriceRaw": "12/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 44.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8505380333951762
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Princess Is Olivia",
+        "selectionId": 60580209
+      },
+      "paddypower": {
+        "winPrice": 34.0,
+        "winPriceRaw": "33/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 170.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.8961224489795918
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Tailgunner Joe",
+        "selectionId": 84926435
+      },
+      "paddypower": {
+        "winPrice": 51.0,
+        "winPriceRaw": "50/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 310.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9120718323910875
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Greenwich Village",
+        "selectionId": 1243198
+      },
+      "paddypower": {
+        "winPrice": 34.0,
+        "winPriceRaw": "33/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 300.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9394949494949495
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Ocean Bear",
+        "selectionId": 87257659
+      },
+      "paddypower": {
+        "winPrice": 67.0,
+        "winPriceRaw": "66/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9540984195402299
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Vitruvian Man",
+        "selectionId": 3292060
+      },
+      "paddypower": {
+        "winPrice": 41.0,
+        "winPriceRaw": "40/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 590.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9605667372881356
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Third Beer",
+        "selectionId": 87821697
+      },
+      "paddypower": {
+        "winPrice": 41.0,
+        "winPriceRaw": "40/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 590.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9606624005534418
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Litmus Test",
+        "selectionId": 87257634
+      },
+      "paddypower": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 230.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9654121376811594
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Just Deeds",
+        "selectionId": 85790930
+      },
+      "paddypower": {
+        "winPrice": 17.0,
+        "winPriceRaw": "16/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 290.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9685684430512017
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Duke Silver",
+        "selectionId": 65745544
+      },
+      "paddypower": {
+        "winPrice": 17.0,
+        "winPriceRaw": "16/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 310.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9703931451612903
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Rockies Balboa",
+        "selectionId": 87963946
+      },
+      "paddypower": {
+        "winPrice": 41.0,
+        "winPriceRaw": "40/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9717976063514634
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:16:00Z",
+      "marketName": "23:16 Santa Anita Park - R9 1m Grd2",
+      "betfairWinMarketId": "1.267272231",
+      "runner": {
+        "name": "Melismatic",
+        "selectionId": 84790392
+      },
+      "paddypower": {
+        "winPrice": 29.0,
+        "winPriceRaw": "28/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 590.0,
+        "placeLay": 970.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9720216669578892
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Cane Creek Road",
+        "selectionId": 36532316
+      },
+      "paddypower": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 230.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9722463768115942
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Dr. Kapur",
+        "selectionId": 87468739
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 230.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9745244565217391
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Northern Voyage",
+        "selectionId": 15921680
+      },
+      "paddypower": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 580.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9793455313159747
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Tagermeen",
+        "selectionId": 85871800
+      },
+      "paddypower": {
+        "winPrice": 15.0,
+        "winPriceRaw": "14/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 410.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9797685415629667
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Fair Grounds - R10 6f Allw",
+      "betfairWinMarketId": "1.267272084",
+      "runner": {
+        "name": "Giotto",
+        "selectionId": 5045265
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 980.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9819962467745719
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Circle Tap",
+        "selectionId": 86943435
+      },
+      "paddypower": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 960.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9853268678160919
+    },
+    {
+      "venue": "Santa Anita Park",
+      "country": "US",
+      "offTime": "2026-12-26T23:49:00Z",
+      "marketName": "23:49 Santa Anita Park - R10 7f Grd1",
+      "betfairWinMarketId": "1.267272234",
+      "runner": {
+        "name": "Decisive Win",
+        "selectionId": 95975833
+      },
+      "paddypower": {
+        "winPrice": 21.0,
+        "winPriceRaw": "20/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.985405781957506
+    },
+    {
+      "venue": "Turf Paradise",
+      "country": "US",
+      "offTime": "2026-12-26T23:15:00Z",
+      "marketName": "23:15 Turf Paradise - R8 1m Claim",
+      "betfairWinMarketId": "1.267272177",
+      "runner": {
+        "name": "Wheeler Dealer",
+        "selectionId": 46930152
+      },
+      "paddypower": {
+        "winPrice": 17.0,
+        "winPriceRaw": "16/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 870.0,
+        "placeLay": 990.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.9881086729362591
+    }
+  ]
+}
