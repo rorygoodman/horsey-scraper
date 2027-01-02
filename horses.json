@@ -1,0 +1,558 @@
+{
+  "computedAt": "2027-01-02T20:22:11.498057Z",
+  "betfairScrapedAt": "2027-01-02T20:22:02.760220Z",
+  "paddypowerScrapedAt": "2027-01-02T20:22:04.064448Z",
+  "horseCount": 22,
+  "horses": [
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Ganodin",
+        "selectionId": 95784977
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 4.3,
+        "placeLay": 2.54,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.1903955319538546
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Currumbin",
+        "selectionId": 64778502
+      },
+      "paddypower": {
+        "winPrice": 4.333333333333333,
+        "winPriceRaw": "10/3",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 4.9,
+        "placeLay": 2.64,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.21060090702947853
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Charlies Choice",
+        "selectionId": 59965
+      },
+      "paddypower": {
+        "winPrice": 5.5,
+        "winPriceRaw": "9/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 6.4,
+        "placeLay": 3.2,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.23828125
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:40:00Z",
+      "marketName": "20:40 Belmont Park - R9 1m Allw Claim",
+      "betfairWinMarketId": "1.267474010",
+      "runner": {
+        "name": "Play It Again",
+        "selectionId": 1132519
+      },
+      "paddypower": {
+        "winPrice": 2.2,
+        "winPriceRaw": "6/5",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 2.84,
+        "placeLay": 1.74,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.25635421725756835
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Gemmari",
+        "selectionId": 76268925
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 8.6,
+        "placeLay": 4.3,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.25872093023255816
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2027-01-02T20:34:00Z",
+      "marketName": "20:34 Tampa Bay Downs - R7 1m Claim",
+      "betfairWinMarketId": "1.267474243",
+      "runner": {
+        "name": "Eazy Whirled",
+        "selectionId": 71770297
+      },
+      "paddypower": {
+        "winPrice": 3.0,
+        "winPriceRaw": "2/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.4,
+        "placeLay": 2.46,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.27427068388330944
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "Never Odd Or Even",
+        "selectionId": 103380358
+      },
+      "paddypower": {
+        "winPrice": 2.5,
+        "winPriceRaw": "6/4",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 3.25,
+        "placeLay": 1.91,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.2750704792589609
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Narragansett",
+        "selectionId": 51072134
+      },
+      "paddypower": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 7.8,
+        "placeLay": 3.9,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.27884615384615374
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Salvezza",
+        "selectionId": 12372943
+      },
+      "paddypower": {
+        "winPrice": 12.0,
+        "winPriceRaw": "11/1",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 15.0,
+        "placeLay": 6.4,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.30703125
+    },
+    {
+      "venue": "Southwell",
+      "country": "GB",
+      "offTime": "2027-01-02T20:30:00Z",
+      "marketName": "20:30 Southwell - 1m4f Hcap",
+      "betfairWinMarketId": "1.267458339",
+      "runner": {
+        "name": "Amrum",
+        "selectionId": 45502181
+      },
+      "paddypower": {
+        "winPrice": 8.5,
+        "winPriceRaw": "15/2",
+        "eachWayTerms": {
+          "fraction": 0.25,
+          "places": 2
+        }
+      },
+      "betfair": {
+        "winLay": 11.0,
+        "placeLay": 4.8,
+        "placeMarket": "TOP_2"
+      },
+      "edge": -0.314157196969697
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:40:00Z",
+      "marketName": "20:40 Belmont Park - R9 1m Allw Claim",
+      "betfairWinMarketId": "1.267474010",
+      "runner": {
+        "name": "Lasting Peace",
+        "selectionId": 49347437
+      },
+      "paddypower": {
+        "winPrice": 11.0,
+        "winPriceRaw": "10/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 12.0,
+        "placeLay": 6.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.31439393939393945
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:40:00Z",
+      "marketName": "20:40 Belmont Park - R9 1m Allw Claim",
+      "betfairWinMarketId": "1.267474010",
+      "runner": {
+        "name": "Oscar Cheer",
+        "selectionId": 102524259
+      },
+      "paddypower": {
+        "winPrice": 6.5,
+        "winPriceRaw": "11/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.2,
+        "placeLay": 3.75,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.3236585365853658
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2027-01-02T20:34:00Z",
+      "marketName": "20:34 Tampa Bay Downs - R7 1m Claim",
+      "betfairWinMarketId": "1.267474243",
+      "runner": {
+        "name": "Lady Embrace",
+        "selectionId": 77341944
+      },
+      "paddypower": {
+        "winPrice": 9.0,
+        "winPriceRaw": "8/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.0,
+        "placeLay": 6.6,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.353030303030303
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:40:00Z",
+      "marketName": "20:40 Belmont Park - R9 1m Allw Claim",
+      "betfairWinMarketId": "1.267474010",
+      "runner": {
+        "name": "Road to Ravello",
+        "selectionId": 102524290
+      },
+      "paddypower": {
+        "winPrice": 7.0,
+        "winPriceRaw": "6/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 9.6,
+        "placeLay": 3.95,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.35693565400843874
+    },
+    {
+      "venue": "Tampa Bay Downs",
+      "country": "US",
+      "offTime": "2027-01-02T20:34:00Z",
+      "marketName": "20:34 Tampa Bay Downs - R7 1m Claim",
+      "betfairWinMarketId": "1.267474243",
+      "runner": {
+        "name": "Nashville Slew",
+        "selectionId": 71695038
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.0,
+        "placeLay": 8.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.4005681818181819
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "Brillianteering",
+        "selectionId": 103851876
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 10.0,
+        "placeLay": 7.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.46071428571428574
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "Littleberry",
+        "selectionId": 101640338
+      },
+      "paddypower": {
+        "winPrice": 7.5,
+        "winPriceRaw": "13/2",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 11.0,
+        "placeLay": 5.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.46081504702194365
+    },
+    {
+      "venue": "Belmont Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:40:00Z",
+      "marketName": "20:40 Belmont Park - R9 1m Allw Claim",
+      "betfairWinMarketId": "1.267474010",
+      "runner": {
+        "name": "Perfect Dream",
+        "selectionId": 176205
+      },
+      "paddypower": {
+        "winPrice": 3.0,
+        "winPriceRaw": "2/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.7,
+        "placeLay": 2.72,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.4794891640866874
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "Golden Reveille",
+        "selectionId": 102368443
+      },
+      "paddypower": {
+        "winPrice": 7.0,
+        "winPriceRaw": "6/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 8.6,
+        "placeLay": 10.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.48302325581395344
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "Run Kiki Run",
+        "selectionId": 103851872
+      },
+      "paddypower": {
+        "winPrice": 4.0,
+        "winPriceRaw": "3/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 5.6,
+        "placeLay": 10.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5628571428571428
+    },
+    {
+      "venue": "Oaklawn Park",
+      "country": "US",
+      "offTime": "2027-01-02T20:29:00Z",
+      "marketName": "20:29 Oaklawn Park - R6 1m1f Mdn",
+      "betfairWinMarketId": "1.267474327",
+      "runner": {
+        "name": "After the Storm",
+        "selectionId": 5869521
+      },
+      "paddypower": {
+        "winPrice": 10.0,
+        "winPriceRaw": "9/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 17.0,
+        "placeLay": 9.8,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.5630252100840336
+    },
+    {
+      "venue": "Fair Grounds",
+      "country": "US",
+      "offTime": "2027-01-02T20:50:00Z",
+      "marketName": "20:50 Fair Grounds - R3 6f Allw",
+      "betfairWinMarketId": "1.267474051",
+      "runner": {
+        "name": "Lots of Kisses",
+        "selectionId": 87559784
+      },
+      "paddypower": {
+        "winPrice": 26.0,
+        "winPriceRaw": "25/1",
+        "eachWayTerms": {
+          "fraction": 0.2,
+          "places": 3
+        }
+      },
+      "betfair": {
+        "winLay": 440.0,
+        "placeLay": 9.0,
+        "placeMarket": "TOP_3"
+      },
+      "edge": -0.6371212121212122
+    }
+  ]
+}
